@@ -71,7 +71,11 @@ const myBook:Book={
 };
 
 function toggleReadStatus(book:Book,isRead:boolean=true):iReadStatus{
-    return {...book,isRead};
+    return {
+        title:book.title,
+        author:book.author,
+        publishedYear:book.publishedYear,
+        isRead:isRead};
 }
 
 toggleReadStatus(myBook);
